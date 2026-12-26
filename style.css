@@ -32,6 +32,8 @@ p{text-wrap:pretty}img{display:block}ul,ol{list-style:none;padding:0}a{color:inh
 
 /* Dip is a pile of drawings, as in the app, so the eyes, mouth and flipper can move */
 .dip{position:absolute;aspect-ratio:290/226;pointer-events:none}.dip .body{position:absolute;inset:0;transform-origin:55% 70%;animation:bob 2.6s ease-in-out infinite alternate}.dip img{position:absolute;inset:0;width:100%;height:100%}
+/* hats are drawn on a bigger sheet than the body: 20 more units at each side and 50 more on top */
+.dip .wear:is([src*=padauk],[src*=bamboo],[src*=gaung]){inset:auto;left:-6.897%;top:-22.124%;width:113.793%;height:122.124%}
 .dip .happy,.dip .laugh{visibility:hidden}.dip.glad .happy,.dip.glad .laugh{visibility:visible}.dip.glad .eye,.dip.glad .mouth{visibility:hidden}
 .dip .eye{transform-origin:79% 36%;animation:blink 5.2s infinite}.dip .arm{transform-origin:64% 66%;animation:paddle 1.3s ease-in-out infinite alternate}
 @keyframes bob{from{transform:translateY(-1.5%) rotate(-2deg)}to{transform:translateY(2%) rotate(2deg)}}
